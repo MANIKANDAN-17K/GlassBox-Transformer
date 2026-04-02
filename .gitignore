@@ -1,0 +1,38 @@
+# Python cache
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+
+venv/
+env/
+transformer_env/
+
+# VS Code
+
+.vscode/
+
+# Jupyter Notebook checkpoints
+
+.ipynb_checkpoints/
+
+# Logs
+
+*.log
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# PyTorch
+
+*.pt
+*.pth
+
+# Temporary files
+
+*.tmp
